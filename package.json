@@ -1,0 +1,16 @@
+{
+  "name": "keto-variation-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first keto meal-variation app — database-truth + AI-creativity, zero dependencies.",
+  "keywords": ["keto", "meal-planner", "nutrition", "ai", "gemini", "node", "zero-dependency", "low-carb"],
+  "homepage": "https://github.com/ahasol/keto-variation-engine#readme",
+  "repository": { "type": "git", "url": "https://github.com/ahasol/keto-variation-engine.git" },
+  "author": "Ahmed Soliman",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  }
+}

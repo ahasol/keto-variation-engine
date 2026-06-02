@@ -1,0 +1,12 @@
+# secrets — never commit
+.env
+.env.local
+.env.*.local
+
+# runtime / logs
+*.log
+
+# OS / tooling
+.DS_Store
+node_modules/
+.claude/

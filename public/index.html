@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Keto Variation Engine</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">🥑</span>
+        <div>
+          <h1>Keto Variation Engine</h1>
+          <p class="tagline">Never the same plate twice.</p>
+        </div>
+      </div>
+      <div class="status">
+        <span id="budget-chip" class="chip chip-budget">Daily budget · 20g net</span>
+        <span id="ai-chip" class="chip" title="AI recipe status">AI · …</span>
+      </div>
+    </header>
+
+    <nav class="tabs" id="tabs">
+      <button data-view="today" class="tab active">Today</button>
+      <button data-view="week" class="tab">Week</button>
+      <button data-view="cravings" class="tab">Cravings</button>
+      <button data-view="restaurant" class="tab">Restaurant</button>
+      <button data-view="sauces" class="tab">Sauces</button>
+      <button data-view="fridge" class="tab">Fridge</button>
+      <button data-view="favorites" class="tab">Favorites</button>
+      <button data-view="shopping" class="tab">Shopping</button>
+    </nav>
+
+    <main id="view"></main>
+
+    <footer class="foot">
+      <span>Local · private · your data stays in this browser.</span>
+      <span id="lib-count"></span>
+    </footer>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

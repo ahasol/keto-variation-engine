@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2417"/>
+      <stop offset="1" stop-color="#0f130d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g transform="translate(150,150)">
+    <ellipse cx="0" cy="6" rx="82" ry="104" fill="#3f7d3a"/>
+    <ellipse cx="0" cy="12" rx="60" ry="80" fill="#cfe39b"/>
+    <ellipse cx="0" cy="16" rx="41" ry="55" fill="#e9f1c8"/>
+    <circle cx="0" cy="28" r="34" fill="#8a5a2b"/>
+  </g>
+  <text x="300" y="120" font-size="54" font-weight="700" fill="#e8efe2">Keto Variation Engine</text>
+  <text x="302" y="162" font-size="25" fill="#9aa890">Never the same plate twice.</text>
+  <text x="302" y="214" font-size="20" fill="#8fc56b">133 ingredients · ~11,000 meal combinations · keto-locked by design · local-first, AI-optional</text>
+</svg>
